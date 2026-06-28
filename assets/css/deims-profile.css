@@ -1,0 +1,30 @@
+/**
+ * @file
+ * DEIMS Profile — component styles.
+ */
+
+/* Profile wrapper states */
+.deims-profile--has-photo {}
+
+.deims-profile--no-photo .user-picture {
+  display: none; /* Hide the empty Drupal picture field wrapper. */
+}
+
+/* Profile photo component */
+.deims-profile-photo {
+  display: inline-block;
+  position: relative;
+}
+
+.deims-profile-photo__image {
+  border-radius: 50%;
+  display: block;
+  height: 120px;
+  object-fit: cover;
+  width: 120px;
+}
+
+.deims-profile-photo--default .deims-profile-photo__image {
+  filter: grayscale(20%);
+  opacity: 0.85;
+}

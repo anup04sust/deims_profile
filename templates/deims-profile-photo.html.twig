@@ -1,0 +1,27 @@
+{#
+/**
+ * @file
+ * Default theme implementation for the DEIMS profile photo.
+ *
+ * Available variables:
+ * - uri: The absolute URL of the profile photo (user-uploaded or default avatar).
+ * - alt: The alt text for the image.
+ * - is_default: TRUE when the default avatar is shown, FALSE when the user
+ *   has uploaded their own photo.
+ * - account: The user entity whose photo is displayed.
+ *
+ * @ingroup themeable
+ */
+#}
+<div class="deims-profile-photo{{ is_default ? ' deims-profile-photo--default' : '' }}">
+  <img
+    src="{{ uri }}"
+    alt="{{ alt }}"
+    class="deims-profile-photo__image"
+    loading="lazy"
+    {% if is_default %}data-deims-default-avatar="true"{% endif %}
+  />
+  {% if is_default %}
+    <span class="visually-hidden">{{ 'Default profile photo'|t }}</span>
+  {% endif %}
+</div>

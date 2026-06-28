@@ -1,0 +1,11 @@
+<?php
+
+/**
+ * @file
+ * DEIMS Profile module.
+ *
+ * Provides profile management functionality for the DEIMS platform,
+ * including user default profile photo handling and profile data alteration.
+ */
+
+declare(strict_types=1);

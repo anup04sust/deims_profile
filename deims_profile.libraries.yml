@@ -1,0 +1,22 @@
+profile:
+  version: '1.0.0'
+  css:
+    component:
+      assets/css/deims-profile.css: {}
+  js:
+    assets/js/deims-profile.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+
+profile_form:
+  version: '1.0.0'
+  css:
+    component:
+      assets/css/deims-profile-form.css: {}
+  js:
+    assets/js/deims-profile-form.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - deims_profile/profile

@@ -1,0 +1,24 @@
+{
+  "name": "anup04sust/deims_profile",
+  "description": "Provides profile management functionality for DEIMS, including user profile photo defaults and profile data alteration hooks.",
+  "type": "drupal-module",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Anup Biswas",
+      "homepage": "https://github.com/anup04sust",
+      "role": "Maintainer"
+    }
+  ],
+  "support": {
+    "source": "https://github.com/anup04sust/deims_profile",
+    "issues": "https://github.com/anup04sust/deims_profile/issues"
+  },
+  "require": {
+    "php": ">=8.3",
+    "drupal/core": "^11 || ^12",
+    "anup04sust/deims_core": "*"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}

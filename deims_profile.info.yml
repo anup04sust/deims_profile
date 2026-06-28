@@ -1,0 +1,7 @@
+name: 'DEIMS Profile'
+type: module
+description: 'Provides profile management functionality for DEIMS, including user profile photo defaults and profile data alteration hooks.'
+package: deims
+core_version_requirement: ^10 || ^11 || ^12
+dependencies:
+  - deims:deims_core

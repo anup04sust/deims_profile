@@ -1,0 +1,12 @@
+services:
+
+  # Hook class registered as a service so Drupal's DI container
+  # can inject dependencies automatically (Drupal 11 / 12 pattern).
+  deims_profile.profile_hooks:
+    class: Drupal\deims_profile\Hook\ProfileHooks
+    arguments:
+      - '@current_user'
+      - '@file_url_generator'
+      - '@module_handler'
+    tags:
+      - { name: module.hook }   # Required for attribute-based hooks in D11+
